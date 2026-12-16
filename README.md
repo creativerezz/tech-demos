@@ -32,3 +32,4 @@ bunx serve dist/pages -l 4173
 | Slug | Tech | Date | PR |
 |------|------|------|-----|
 | taste-direction-deck | Taste Skill v2 | 2026-10-28 | *(PR pending)* |
+| void-fullstack-starter | Void (VoidZero) | 2026-10-29 | *(PR pending)* |
